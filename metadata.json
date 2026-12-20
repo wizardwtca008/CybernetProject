@@ -1,0 +1,6 @@
+{
+  "name": "CyberNet Service Proposal CRM Portal",
+  "description": "Service Proposal CRM & Lead Management Portal for CyberNet with lead pipeline, multi-service proposal generation, WhatsApp click-to-chat tracking, follow-ups, analytics, and downloadable Hostinger PHP/MySQL package.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
